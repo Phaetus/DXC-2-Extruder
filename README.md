@@ -28,7 +28,7 @@ Phaetus Facebook: www.facebook.com/Phaetus3DP
 Phaetus Youtube: www.youtube.com/@Phaetus3D
 
 # Youtube link
-Detailed introduction video: https://www.youtube.com/watch?v=ugd_S1V_YZU
+Detailed instruction video: https://www.youtube.com/watch?v=LuGXnip7lhU
 
 # Disclaimers
 All models are shared for personal use only and commercial use is prohibited.
